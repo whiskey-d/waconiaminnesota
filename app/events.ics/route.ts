@@ -57,6 +57,7 @@ export function GET() {
   ];
 
   for (const e of events) {
+    if (e.datesTba) continue; // no real dates yet: a calendar entry would be a guess
     const startDt = toIcsDateTime(e.dateSort, e.startTime);
     const endDt = toIcsDateTime(e.endDateSort ?? e.dateSort, e.endTime);
     const url = `https://waconiaminnesota.org/events/${e.slug}`;

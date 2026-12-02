@@ -139,7 +139,8 @@ export default async function EventDetailPage({ params }: Props) {
 
       {/* JSON-LD Event — multi-day events use endDateSort; recurring events
           add eventSchedule so search engines understand the recurrence. */}
-      <script
+      {/* No Event markup while the organizer hasn't posted dates: the placeholder dateSort would tell search engines a date that isn't real. */}
+      {!event.datesTba && <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -210,7 +211,7 @@ export default async function EventDetailPage({ params }: Props) {
                   : undefined,
           }),
         }}
-      />
+      />}
     </div>
   );
 }

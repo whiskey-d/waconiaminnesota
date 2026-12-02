@@ -2241,7 +2241,7 @@ export const guides: Guide[] = [
       },
       {
         type: "text",
-        body: "The Tree Lighting is at 6pm on the Friday after Thanksgiving (November 27 in 2026) at the City Square Park gazebo. The Christkindlsmarkt, which moved to City Square Park in 2025 after 19 years in Excelsior, runs over two December weekends; in 2025 it was December 5 to 7 and 12 to 14, and 2026 dates had not been announced as of early October. Before that, the Chamber's D.E.A.R. Day shopping event is November 7, 2026. See our Christmas in Waconia guide for details.",
+        body: "The Tree Lighting is at 6pm on the Friday after Thanksgiving (November 27 in 2026) at the City Square Park gazebo. The Christkindlsmarkt, which moved to City Square Park in 2025 after 19 years in Excelsior, runs over two December weekends; in 2025 it was December 5 to 7 and 12 to 14, and 2026 dates had not been posted as of December 2. Before that, the Chamber's D.E.A.R. Day shopping event is November 7, 2026. See our Christmas in Waconia guide for details.",
       },
       {
         type: "infoCards",
@@ -2310,7 +2310,7 @@ export const guides: Guide[] = [
       },
       {
         question: "When is the Waconia Christkindlsmarkt?",
-        answer: "Over two weekends in December in City Square Park. In 2025 it ran December 5–7 and 12–14. The 2026 dates had not been announced as of October 5, 2026; check the Waconia Chamber website (destinationwaconia.org).",
+        answer: "Over two weekends in December in City Square Park. In 2025 it ran December 5–7 and 12–14. As of December 2, 2026, the organizer had not posted 2026 dates: its Chamber listing still shows the 2025 market, and christmasinwaconia.com, the festival's old website, now belongs to an unrelated site. Call the organizer at (952) 292-8898 before you go.",
       },
       {
         question: "Is Lake Waconia ice safe in early December?",
@@ -3782,8 +3782,8 @@ export const guides: Guide[] = [
       "Waconia's holiday season: the Christkindlsmarkt in City Square Park, the Tree Lighting on the Friday after Thanksgiving, D.E.A.R. Day on November 7, 2026, and where to warm up.",
     heroImage:
       "https://images.unsplash.com/photo-1518182170546-07661fd94144?w=1600&q=80",
-    updatedDate: "October 5, 2026",
-    updatedIso: "2026-10-05",
+    updatedDate: "December 2, 2026",
+    updatedIso: "2026-12-02",
     publishedIso: "2026-08-13",
     author: "WaconiaGuide Editorial",
     authorSlug: "editorial",
@@ -3803,7 +3803,7 @@ export const guides: Guide[] = [
       },
       {
         type: "text",
-        body: "The market is held in City Square Park (104 E Main St). In 2025 it ran December 5 to 7 and 12 to 14. Its Chamber listing describes handcrafted gifts such as wooden toys, ornaments, nutcrackers, alpaca knits and leather goods, along with live reindeer and alpacas, music and German yodeling, face painting, a magic show and holiday treats. The 2026 dates had not been announced as of October 5, 2026. For updates, check the Waconia Chamber website (destinationwaconia.org).",
+        body: "The market is held in City Square Park (104 E Main St). In 2025 it ran December 5 to 7 and 12 to 14. Its Chamber listing describes handcrafted gifts such as wooden toys, ornaments, nutcrackers, alpaca knits and leather goods, along with live reindeer and alpacas, music and German yodeling, face painting, a magic show and holiday treats. As of December 2, 2026, the organizer had not posted 2026 dates: its Chamber listing still shows the 2025 market, and christmasinwaconia.com, the festival's old website, now belongs to an unrelated site. Call the organizer at (952) 292-8898 before you go.",
       },
       {
         type: "heading",
@@ -3827,7 +3827,7 @@ export const guides: Guide[] = [
           {
             icon: "🏮",
             title: "Christkindlsmarkt Listing",
-            body: "Our event page will carry the 2026 dates once the organizer announces them.",
+            body: "Our event page will carry the 2026 dates once the organizer posts them.",
             link: { label: "Event details →", href: "/events/waconia-christkindlsmarkt-2026" },
           },
           {
@@ -3858,7 +3858,7 @@ export const guides: Guide[] = [
       },
     ],
     sidebarFacts: [
-      { label: "Christkindlsmarkt 2026", value: "Dates not yet announced" },
+      { label: "Christkindlsmarkt 2026", value: "Dates not posted as of Dec 2" },
       { label: "Location", value: "City Square Park, 104 E Main St" },
       { label: "Tree Lighting", value: "Nov 27, 2026 · 6pm" },
       { label: "D.E.A.R. Day", value: "Nov 7, 2026 · 9am–4pm" },
@@ -3887,7 +3887,7 @@ export const guides: Guide[] = [
       {
         question: "When is the Waconia Christkindlsmarkt?",
         answer:
-          "It is held in December in City Square Park, downtown Waconia. In 2025 it ran December 5–7 and 12–14. The 2026 dates had not been announced as of October 5, 2026; check the Waconia Chamber website (destinationwaconia.org) for updates.",
+          "It is held in December in City Square Park, downtown Waconia. In 2025 it ran December 5–7 and 12–14. As of December 2, 2026, the organizer had not posted 2026 dates: its Chamber listing still shows the 2025 market, and christmasinwaconia.com, the festival's old website, now belongs to an unrelated site. Call the organizer at (952) 292-8898 before you go.",
       },
       {
         question: "Is there a Christmas market near Minneapolis?",
