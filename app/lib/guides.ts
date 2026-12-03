@@ -3567,7 +3567,7 @@ export const guides: Guide[] = [
           {
             icon: "✅",
             title: "Verify Before You Tour",
-            body: "Build your shortlist from authoritative sources: Medicare.gov's Care Compare, the Minnesota Board on Aging / Senior LinkAge Line (1-800-333-2433), and the MN Dept. of Health licensing lookup for assisted-living and care facilities.",
+            body: "Build your shortlist from authoritative sources: Medicare.gov's Care Compare, the Minnesota Board on Aging's Minnesota Aging Pathways line, formerly the Senior LinkAge Line (1-800-333-2433), and the MN Dept. of Health licensing lookup for assisted-living and care facilities.",
           },
           {
             icon: "🏥",
@@ -3600,7 +3600,7 @@ export const guides: Guide[] = [
       { label: "Regional hospital", value: "Ridgeview Medical Center" },
       { label: "Care levels", value: "55+, independent, assisted, memory" },
       { label: "State help", value: "Elderly Waiver (if eligible)" },
-      { label: "Verify via", value: "Senior LinkAge Line" },
+      { label: "Verify via", value: "Minnesota Aging Pathways" },
       { label: "County", value: "Carver County" },
     ],
     keywords: [
@@ -3640,7 +3640,7 @@ export const guides: Guide[] = [
       {
         question: "How do I find and vet senior living communities near Waconia?",
         answer:
-          "Use authoritative sources rather than unvetted lists: Medicare.gov's Care Compare, the Minnesota Board on Aging / Senior LinkAge Line (1-800-333-2433), and the Minnesota Department of Health's licensing lookup for assisted-living and care facilities. Then tour your shortlist and ask about care levels, staffing, costs, and emergency procedures.",
+          "Use authoritative sources rather than unvetted lists: Medicare.gov's Care Compare, the Minnesota Board on Aging's Minnesota Aging Pathways line, formerly the Senior LinkAge Line (1-800-333-2433), and the Minnesota Department of Health's licensing lookup for assisted-living and care facilities. Then tour your shortlist and ask about care levels, staffing, costs, and emergency procedures.",
       },
     ],
   },
