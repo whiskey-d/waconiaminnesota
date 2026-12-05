@@ -1,5 +1,18 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+
+// The homepage ranks (page 2) for "city of waconia" and its variants. Title and H1 name the city
+// without implying this is the City's own site; the City Hall section below answers the query
+// and points to waconiamn.gov. Facts checked against waconiamn.gov on 2026-12-05.
+export const metadata: Metadata = {
+  title: { absolute: "Waconia, MN Guide: City of Waconia, Lake & Things to Do" },
+  description:
+    "An independent guide to the City of Waconia, Minnesota: City Hall hours and contacts, Lake Waconia, events, dining and things to do.",
+  alternates: { canonical: "/" },
+};
+
+const CITY_SITE = "https://www.waconiamn.gov";
 
 export default function HomePage() {
   return (
@@ -17,11 +30,8 @@ export default function HomePage() {
         <div className="absolute inset-0 gradient-overlay" />
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white px-4 max-w-3xl">
-            <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-primary bg-white/10 backdrop-blur-sm px-4 py-1.5 rounded-full mb-6">
-              Your Definitive Travel Guide
-            </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-              Experience Lake Waconia
+              Waconia, Minnesota: a guide to the city and its lake
             </h1>
             <p className="text-lg sm:text-xl text-white/90 leading-relaxed mb-8 max-w-2xl mx-auto">
               Your definitive guide to Minnesota&apos;s premier destination for
@@ -66,6 +76,93 @@ export default function HomePage() {
                 </p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* City of Waconia: answers the "city of waconia" query (people looking for City Hall and services) */}
+      <section id="city-of-waconia" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
+        <div className="grid lg:grid-cols-5 gap-10">
+          <div className="lg:col-span-2">
+            <h2 className="text-3xl font-bold text-text-primary tracking-tight mb-4">
+              City of Waconia: City Hall, hours and services
+            </h2>
+            <p className="text-text-muted leading-relaxed mb-4">
+              The City of Waconia is a city of about 14,100 people in Carver County, on the south
+              shore of Lake Waconia. City Hall handles utility billing, building permits, council
+              meetings and city jobs. Vehicle tabs and titles are not a City Hall service; they go through
+              the{" "}
+              <Link href="/directory/dmv-waconia-mn" className="text-primary underline underline-offset-2">
+                Waconia deputy registrar
+              </Link>{" "}
+              on Main Street.
+            </p>
+            <p className="text-sm text-text-muted leading-relaxed">
+              WaconiaGuide is an independent local guide, not the city government. For official
+              business, use the City&apos;s own site,{" "}
+              <a href={CITY_SITE} className="text-primary underline underline-offset-2" rel="noopener">
+                waconiamn.gov
+              </a>
+              .
+            </p>
+          </div>
+          <div className="lg:col-span-3 grid sm:grid-cols-2 gap-4">
+            <div className="bg-surface rounded-xl border border-border p-6">
+              <h3 className="font-semibold text-text-primary mb-3">Waconia City Hall</h3>
+              <p className="text-text-muted text-sm leading-relaxed">
+                201 South Vine Street
+                <br />
+                Waconia, MN 55387
+                <br />
+                <a href="tel:+19524422184" className="text-primary font-medium">
+                  952-442-2184
+                </a>
+              </p>
+            </div>
+            <div className="bg-surface rounded-xl border border-border p-6">
+              <h3 className="font-semibold text-text-primary mb-3">Office hours</h3>
+              <p className="text-text-muted text-sm leading-relaxed">
+                Monday to Thursday, 7:30 a.m. to 4:30 p.m.
+                <br />
+                Friday, 7:30 a.m. to 11:30 a.m.
+              </p>
+            </div>
+            <div className="bg-surface rounded-xl border border-border p-6">
+              <h3 className="font-semibold text-text-primary mb-3">City Council</h3>
+              <p className="text-text-muted text-sm leading-relaxed">
+                Meets on Monday evenings at 6:00 p.m., usually twice a month. Dates, agendas and
+                minutes are on the{" "}
+                <a href={`${CITY_SITE}/505/Agendas-Minutes`} className="text-primary underline underline-offset-2" rel="noopener">
+                  City&apos;s agendas page
+                </a>
+                .
+              </p>
+            </div>
+            <div className="bg-surface rounded-xl border border-border p-6">
+              <h3 className="font-semibold text-text-primary mb-3">Common city tasks</h3>
+              <ul className="text-sm space-y-1.5">
+                <li>
+                  <a href={`${CITY_SITE}/221/Utility-Billing`} className="text-primary underline underline-offset-2" rel="noopener">
+                    Pay or set up a utility bill
+                  </a>
+                </li>
+                <li>
+                  <a href={`${CITY_SITE}/263/Permits-Applications`} className="text-primary underline underline-offset-2" rel="noopener">
+                    Permits and applications
+                  </a>
+                </li>
+                <li>
+                  <a href="https://waconia.applicantstack.com/x/openings" className="text-primary underline underline-offset-2" rel="noopener">
+                    City of Waconia jobs
+                  </a>
+                </li>
+                <li>
+                  <Link href="/guides/moving-to-waconia" className="text-primary underline underline-offset-2">
+                    New to town? Our moving guide
+                  </Link>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -416,6 +513,16 @@ const homepageFaqs = [
     question: "What are the best things to do in Waconia?",
     answer:
       "Top activities include boating and fishing on Lake Waconia, swimming at Lake Waconia Regional Park, dining downtown at Iron Tap, Pangea Cafe and Bode Gray's, wine at Schram Vineyards, Sovereign Estate and Parley Lake, the Carver County Fair, and seasonal events like Nickle Dickle Day, the Scarecrow Tour, and Tree Lighting in the Park.",
+  },
+  {
+    question: "How do I contact the City of Waconia?",
+    answer:
+      "Waconia City Hall is at 201 South Vine Street, Waconia, MN 55387, phone 952-442-2184. It is open Monday to Thursday 7:30 a.m. to 4:30 p.m. and Friday 7:30 a.m. to 11:30 a.m. The City's official website is waconiamn.gov.",
+  },
+  {
+    question: "Is WaconiaGuide the City of Waconia's official website?",
+    answer:
+      "No. WaconiaGuide (waconiaminnesota.org) is an independent local guide. The City of Waconia's official website is waconiamn.gov, where you can pay utility bills, apply for permits and read council agendas.",
   },
   {
     question: "What is the population of Waconia, MN?",
