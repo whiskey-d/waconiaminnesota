@@ -98,6 +98,17 @@ export interface Business {
     outdoorSeating: string;
   };
   image: string;
+  /** Overrides the default "<name> — Waconia, MN" title when search data shows a better match. */
+  seoTitle?: string;
+  /** Overrides the meta description (defaults to `description`). */
+  seoDescription?: string;
+  /** Short sourced facts block, rendered under About. Every row must come from `sources`, checked on `checkedDate`. */
+  facts?: {
+    heading: string;
+    rows: { label: string; value: string; href?: string }[];
+    sources: { label: string; url: string }[];
+    checkedDate: string;
+  };
 }
 
 const STANDARD_HOURS_24: { day: string; hours: string }[] = [
@@ -680,7 +691,25 @@ export const businesses: Business[] = [
     priceLevel: "$",
     shortDescription: "Vehicle tabs, titles and DNR licenses",
     description:
-      "Waconia's deputy registrar handles vehicle tabs, titles and registration, DNR registrations, fishing and hunting licenses, and disability plates. It does not handle first-time driver's licenses, renewals, name changes or REAL ID; those go to the Carver County License Center in Chaska.",
+      "The Waconia DMV (deputy registrar) at 222 W Main St is open Monday to Thursday 7:30am to 5pm and Friday 7:30am to 1pm, and closed weekends. It handles tab renewals, title transfers (including same-day duplicate titles), license plates, disability plates and placards, DNR registrations, fishing and hunting licenses, and replacement driver's licenses. It does not do first-time licenses, license renewals, name changes or enhanced licenses; those go to the Carver County License Center in Chaska.",
+    seoTitle: "Waconia DMV Hours: Mon–Thu 7:30–5, Fri 7:30–1",
+    seoDescription:
+      "Waconia DMV, 222 W Main St: Mon–Thu 7:30am–5pm, Fri 7:30am–1pm. Tabs, titles, plates, DNR and fishing licenses. License renewals go to Chaska.",
+    facts: {
+      heading: "Waconia DMV at a glance",
+      rows: [
+        { label: "Hours", value: "Mon–Thu 7:30am–5pm · Fri 7:30am–1pm · Sat–Sun closed" },
+        { label: "Address", value: "222 W Main St, Waconia, MN 55387" },
+        { label: "Phone", value: "(952) 442-4038", href: "tel:+19524424038" },
+        { label: "Handles", value: "Tab renewals, title transfers, same-day duplicate titles, license plates, disability plates and placards, DNR registrations, fish and game licenses, replacement driver's licenses" },
+        { label: "Not here", value: "First-time licenses, license renewals, name changes, enhanced licenses (Carver County License Center, 418 N Pine St, Chaska, (952) 361-1900)" },
+      ],
+      sources: [
+        { label: "Minnesota DVS office finder (office 070 Waconia)", url: "https://onlineservices.dps.mn.gov/EServices/?Link=OfficeSearch" },
+        { label: "City of Waconia FAQ", url: "https://www.waconiamn.gov/Faq.aspx?QID=128" },
+      ],
+      checkedDate: "December 22, 2026",
+    },
     address: "222 W Main St, Waconia, MN 55387",
     lat: 44.8507,
     lng: -93.7872,
@@ -974,7 +1003,28 @@ export const businesses: Business[] = [
     priceLevel: "$",
     shortDescription: "Independent School District 110",
     description:
-      "Independent School District 110, Waconia Public Schools: Waconia High School, Waconia Middle School, and three elementary schools (Bayview, Laketown and Southview). Waconia competes in the Metro West Conference; the mascot is the Wildcats. The district office is at 512 Industrial Blvd.",
+      "Waconia Public Schools is Independent School District 110 (ISD 110). The district office is at 512 Industrial Blvd, open Monday to Friday 7:30am to 4pm, (952) 442-0600. The district runs Bayview, Laketown and Southview elementary schools, Waconia Middle School, Waconia High School and the Waconia Learning Center. The mascot is the Wildcats.",
+    seoTitle: "ISD 110 Waconia Schools: Office, Phones, Calendar",
+    seoDescription:
+      "ISD 110 district office: 512 Industrial Blvd, (952) 442-0600, Mon–Fri 7:30–4. Addresses and main-office numbers for all six Waconia schools, plus calendars.",
+    facts: {
+      heading: "ISD 110 schools and contacts",
+      rows: [
+        { label: "District office", value: "512 Industrial Blvd · (952) 442-0600 · Mon–Fri 7:30am–4pm" },
+        { label: "Bayview Elementary", value: "24 S Walnut St · (952) 442-0630 · school day 7:55am–2:30pm" },
+        { label: "Laketown Elementary", value: "960 Airport Rd · (952) 442-0690 · school day 7:55am–2:30pm" },
+        { label: "Southview Elementary", value: "225 W 4th St · (952) 442-0620 · school day 7:55am–2:30pm" },
+        { label: "Waconia Middle School", value: "1400 Community Dr · (952) 442-0650 · school day 8:30am–3:15pm" },
+        { label: "Waconia High School", value: "1650 Community Dr · (952) 442-0670 · school day 8:30am–3:05pm" },
+        { label: "Waconia Learning Center", value: "1800 Community Dr · (952) 442-0670 · school day 8:30am–3:05pm" },
+        { label: "Calendars", value: "District academic calendar and each school's calendar", href: "https://isd110.org/district-calendars" },
+      ],
+      sources: [
+        { label: "isd110.org (district home and each school's page)", url: "https://isd110.org/" },
+        { label: "ISD 110 district calendars", url: "https://isd110.org/district-calendars" },
+      ],
+      checkedDate: "December 22, 2026",
+    },
     address: "512 Industrial Blvd, Waconia, MN 55387",
     lat: 44.8460,
     lng: -93.7754,
