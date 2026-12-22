@@ -41,8 +41,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const biz = getBusinessBySlug(slug);
   if (!biz) return {};
   return buildMetadata({
-    title: `${biz.name} — Waconia, MN`,
-    description: biz.description,
+    title: biz.seoTitle ?? `${biz.name} — Waconia, MN`,
+    description: biz.seoDescription ?? biz.description,
     path: `/directory/${biz.slug}`,
     ogImage: biz.image,
   });
@@ -165,6 +165,46 @@ export default async function DirectorySlugPage({ params }: PageProps) {
                 {biz.description}
               </p>
             </section>
+
+            {biz.facts && (
+              <section className="bg-surface rounded-xl border border-border p-6">
+                <h2 className="text-xl font-bold text-text-primary mb-4">
+                  {biz.facts.heading}
+                </h2>
+                <dl className="divide-y divide-border">
+                  {biz.facts.rows.map((row) => (
+                    <div key={row.label} className="py-2.5 sm:grid sm:grid-cols-3 sm:gap-4">
+                      <dt className="text-sm font-semibold text-text-primary">{row.label}</dt>
+                      <dd className="text-sm text-text-muted sm:col-span-2">
+                        {row.href ? (
+                          <a
+                            href={row.href}
+                            className="text-primary underline"
+                            {...(row.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                          >
+                            {row.value}
+                          </a>
+                        ) : (
+                          row.value
+                        )}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="text-xs text-text-muted mt-4">
+                  Checked {biz.facts.checkedDate} against{" "}
+                  {biz.facts.sources.map((src, i) => (
+                    <span key={src.url}>
+                      {i > 0 && (i === biz.facts!.sources.length - 1 ? " and " : ", ")}
+                      <a href={src.url} className="underline" target="_blank" rel="noopener noreferrer">
+                        {src.label}
+                      </a>
+                    </span>
+                  ))}
+                  .
+                </p>
+              </section>
+            )}
 
             {/* Insider Tips */}
             <section className="bg-accent-light border-l-4 border-primary rounded-r-xl p-6">
