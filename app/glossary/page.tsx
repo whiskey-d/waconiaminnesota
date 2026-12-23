@@ -73,7 +73,7 @@ const TERMS: Term[] = [
     definition:
       "Waconia's flagship community festival, held since 1961 on the second Saturday after Labor Day at City Square Park downtown. Free, all-day, family-oriented; the Friday night before has a 21+ street dance at 1st and Vine Streets.",
     links: [
-      { label: "Event Details →", href: "/events/nickle-dickle-day-2026" },
+      { label: "Event Details →", href: "/events/nickle-dickle-day" },
     ],
   },
   {
@@ -82,7 +82,7 @@ const TERMS: Term[] = [
     definition:
       "Five-day annual fair held mid-August at the Carver County Fairgrounds in Waconia. Over 114 years running. 4-H shows, livestock, demolition derby, midway, and live music nightly.",
     links: [
-      { label: "Event Details →", href: "/events/carver-county-fair-2026" },
+      { label: "Event Details →", href: "/events/carver-county-fair" },
     ],
   },
   {

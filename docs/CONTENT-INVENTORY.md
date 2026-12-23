@@ -34,11 +34,11 @@ based on whether the underlying facts can shift.
 | `waconia-neighborhoods` | Biennial | Low | Area character is stable; revisit if a major development opens |
 | `waconia-wedding-venues` | Annual | Medium | Confirm venues still operating + hosting events |
 | `senior-living-in-waconia` | Annual | Medium | Care-level framing stable; verify program names (Elderly Waiver) + verification sources |
-| `nickle-dickle-day` | Annual (Jan) | Medium | Bump the year + dates; mirror `/events/nickle-dickle-day-<year>` |
-| `carver-county-fair` | Annual (Jan) | Medium | Bump dates + "114+ years" count; mirror `/events/carver-county-fair-<year>` |
-| `waconia-farmers-market` | Annual (spring) | Medium | Confirm season dates/hours; mirror `/events/waconia-farmers-market-<year>` |
-| `apple-orchards-near-waconia` | Annual (summer) | Medium | Confirm Deardorff opening weekend + Parley Lake season; mirror `/events/deardorff-apple-season-<year>` |
-| `waconia-christmas` | Annual (fall) | High | Christkindlsmarkt dates announce in fall — replace the "dates TBA" language ASAP; bump D.E.A.R./Pink Friday/Small Business Saturday dates; mirror `/events/waconia-christkindlsmarkt-<year>` |
+| `nickle-dickle-day` | Annual (Jan) | Medium | Bump the year + dates; mirror `/events/nickle-dickle-day` (year-free URL) |
+| `carver-county-fair` | Annual (Jan) | Medium | Bump dates + "114+ years" count; mirror `/events/carver-county-fair` (year-free URL) |
+| `waconia-farmers-market` | Annual (spring) | Medium | Confirm season dates/hours; mirror `/events/waconia-farmers-market` (year-free URL) |
+| `apple-orchards-near-waconia` | Annual (summer) | Medium | Confirm Deardorff opening weekend + Parley Lake season; mirror `/events/deardorff-apple-season` (year-free URL) |
+| `waconia-christmas` | Annual (fall) | High | Christkindlsmarkt dates announce in fall — replace the "dates TBA" language ASAP; bump D.E.A.R./Pink Friday/Small Business Saturday dates; mirror `/events/waconia-christkindlsmarkt` (year-free URL) |
 
 **Event guides:** `nickle-dickle-day`, `carver-county-fair`, and
 `waconia-farmers-market` are editorial companions to the canonical
@@ -52,19 +52,19 @@ that year's date passes.
 
 | Slug | Cadence | Source |
 |---|---|---|
-| `nickle-dickle-day-2026` | Annual | destinationwaconia.org |
-| `waconia-farmers-market-2026` | Annual (spans season) | destinationwaconia.org |
-| `carver-county-fair-2026` | Annual | carvercountyfair.com |
-| `sister-saturday-2026` | Annual | destinationwaconia.org |
-| `scarecrow-tour-2026` | Annual | destinationwaconia.org |
-| `tree-lighting-2026` | Annual | destinationwaconia.org |
-| `deardorff-apple-season-2026` | Annual (spans season) | deardorfforchards.com |
-| `art-wander-2026` | Annual | artwander.com |
-| `fall-on-the-farm-2026` | Annual | Carver County Historical Society |
-| `dear-hunting-day-2026` | Annual | destinationwaconia.org |
-| `pink-friday-2026` | Annual | destinationwaconia.org |
-| `small-business-saturday-2026` | Annual | destinationwaconia.org |
-| `waconia-christkindlsmarkt-2026` | Annual — **2026 exact dates TBA**, replace placeholder when announced | christmasinwaconia.com |
+| `nickle-dickle-day` | Annual | destinationwaconia.org |
+| `waconia-farmers-market` | Annual (spans season) | destinationwaconia.org |
+| `carver-county-fair` | Annual | carvercountyfair.com |
+| `sister-saturday` | Annual | destinationwaconia.org |
+| `scarecrow-tour` | Annual | destinationwaconia.org |
+| `tree-lighting` | Annual | destinationwaconia.org |
+| `deardorff-apple-season` | Annual (spans season) | deardorfforchards.com |
+| `art-wander` | Annual | artwander.com |
+| `fall-on-the-farm` | Annual | Carver County Historical Society |
+| `dear-hunting-day` | Annual | destinationwaconia.org |
+| `pink-friday` | Annual | destinationwaconia.org |
+| `small-business-saturday` | Annual | destinationwaconia.org |
+| `waconia-christkindlsmarkt` | Annual — **2027 dates TBA**, replace placeholder when announced | christmasinwaconia.com |
 
 *(Removed 2026-08-13: `waconia-trivia-night` — host venue Waconia Brewing Co.
 closed January 2026. Added 2026-08-26: Art Wander, Fall on the Farm, Pink

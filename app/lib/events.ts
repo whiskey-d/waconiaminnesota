@@ -8,6 +8,10 @@ export interface Event {
   endTime?: string;   // HH:MM (24h, local) — defaults to 23:59
   recurring: boolean;
   recurringNote?: string;
+  /** The edition this page is about, e.g. '2027'. Shown in the H1 and title; the slug stays year-free. */
+  edition: string;
+  /** When the most recent edition ran, e.g. 'September 19, 2026'. */
+  lastHeld?: string;
   /** Dates not yet published by the organizer: dateSort is only a placeholder for ordering, so no Event markup is emitted. */
   datesTba?: boolean;
   recurrencePattern?: "weekly" | "annual";
@@ -25,11 +29,13 @@ export interface Event {
 
 export const events: Event[] = [
   {
-    slug: 'nickle-dickle-day-2026',
+    slug: 'nickle-dickle-day',
+    edition: '2027',
+    lastHeld: 'September 19, 2026',
     title: 'Nickle Dickle Day',
-    date: 'September 19, 2026',
-    dateSort: '2026-09-19',
-    startTime: '09:00',
+    date: 'September 18, 2027',
+    dateSort: '2027-09-18',
+    startTime: '08:00',
     endTime: '17:00',
     recurring: true,
     recurringNote: 'Annual — every September',
@@ -51,15 +57,18 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'waconia-farmers-market-2026',
+    slug: 'waconia-farmers-market',
+    edition: '2027',
+    lastHeld: 'June 4 to October 15, 2026 (Thursdays)',
     title: 'Waconia Farmers Market & Flea Market',
-    date: 'Every Thursday',
-    dateSort: '2026-06-04',
-    endDateSort: '2026-10-15',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-06-03', // placeholder for ordering only
+    datesTba: true,
+    endDateSort: '2027-10-14',
     startTime: '16:00',
     endTime: '19:00',
     recurring: true,
-    recurringNote: 'Every Thursday, 4–7pm · June 4 to October 15 in 2026',
+    recurringNote: 'Every Thursday, 4–7pm, June to October',
     recurrencePattern: 'weekly',
     recurrenceByDay: 'Thursday',
     venue: 'Waconia Square Parking Lot',
@@ -74,15 +83,17 @@ export const events: Event[] = [
       'Local eggs, jams, honey, and baked goods',
       'Artisan crafts and handmade items',
       'Flea market with vintage finds',
-      'Every Thursday 4–7pm, June 4 to October 15 (2026)',
+      'Every Thursday 4–7pm (the 2026 season ran June 4 to October 15)',
     ],
   },
   {
-    slug: 'carver-county-fair-2026',
+    slug: 'carver-county-fair',
+    edition: '2027',
+    lastHeld: 'August 12–16, 2026',
     title: 'Carver County Fair',
-    date: 'August 12–16, 2026',
-    dateSort: '2026-08-12',
-    endDateSort: '2026-08-16',
+    date: 'August 11–15, 2027',
+    dateSort: '2027-08-11',
+    endDateSort: '2027-08-15',
     startTime: '09:00',
     endTime: '22:00',
     recurring: true,
@@ -105,19 +116,21 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'sister-saturday-2026',
+    slug: 'sister-saturday',
+    edition: '2027',
+    lastHeld: 'May 9, 2026',
     title: 'Sister Saturday',
-    date: 'May 9, 2026',
-    dateSort: '2026-05-09',
+    date: 'May 15, 2027',
+    dateSort: '2027-05-15',
     startTime: '09:00',
-    endTime: '17:00',
+    endTime: '16:00',
     recurring: true,
     recurringNote: 'Annual — every May',
     recurrencePattern: 'annual',
     venue: 'Downtown Waconia',
     address: 'Downtown Waconia, MN 55387',
     description: 'Deals and steals all over downtown Waconia — a spring shopping celebration with specials at participating businesses.',
-    longDescription: "Sister Saturday is Waconia's spring shopping celebration, running 9am to 5pm throughout downtown. Participating businesses offer special deals, promotions, and events for the day. It's the perfect excuse to explore everything downtown Waconia has to offer — from boutiques and restaurants to local services. The event is organized by the Waconia Chamber of Commerce (Destination Waconia) and draws shoppers from across the region looking for a great day out.",
+    longDescription: "Sister Saturday is Waconia's spring shopping celebration, running 9am to 4pm throughout downtown (the Chamber's 2027 hours). Participating businesses offer special deals, promotions, and events for the day. It's the perfect excuse to explore everything downtown Waconia has to offer — from boutiques and restaurants to local services. The event is organized by the Waconia Chamber of Commerce (Destination Waconia) and draws shoppers from across the region looking for a great day out.",
     image: '/images/event-acoustic-sessions.webp',
     category: 'Community',
     free: true,
@@ -127,15 +140,18 @@ export const events: Event[] = [
       'Special promotions at local restaurants',
       'Boutique shopping and local services',
       'Family-friendly, free to attend',
-      '9am–5pm throughout downtown',
+      '9am–4pm throughout downtown (2027)',
     ],
   },
   {
-    slug: 'art-wander-2026',
+    slug: 'art-wander',
+    edition: '2027',
+    lastHeld: 'September 25–27, 2026',
     title: 'Edge of the Big Woods Art Wander',
-    date: 'September 25–27, 2026',
-    dateSort: '2026-09-25',
-    endDateSort: '2026-09-27',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-09-24', // placeholder for ordering only
+    datesTba: true,
+    endDateSort: '2027-09-26',
     recurring: true,
     recurringNote: 'Annual — the last weekend of September',
     recurrencePattern: 'annual',
@@ -156,10 +172,13 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'fall-on-the-farm-2026',
+    slug: 'fall-on-the-farm',
+    edition: '2027',
+    lastHeld: 'September 26, 2026',
     title: 'Fall on the Farm',
-    date: 'September 26, 2026',
-    dateSort: '2026-09-26',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-09-25', // placeholder for ordering only
+    datesTba: true,
     startTime: '10:00',
     endTime: '15:00',
     recurring: true,
@@ -181,18 +200,20 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'scarecrow-tour-2026',
+    slug: 'scarecrow-tour',
+    edition: '2027',
+    lastHeld: 'October 8–18, 2026',
     title: 'Scarecrow Tour',
-    date: 'October 8–18, 2026',
-    dateSort: '2026-10-08',
-    endDateSort: '2026-10-18',
+    date: 'October 14–24, 2027',
+    dateSort: '2027-10-14',
+    endDateSort: '2027-10-24',
     recurring: true,
     recurringNote: 'Annual — every October',
     recurrencePattern: 'annual',
     venue: 'All around Waconia',
     address: 'Waconia, MN 55387',
     description: 'Creatively crafted scarecrows placed all over Waconia — tour them all and vote for your favorite.',
-    longDescription: "The Waconia Scarecrow Tour is a beloved fall tradition that turns the whole town into an outdoor art gallery. Over ten days in October, creatively designed scarecrows are placed at businesses and landmarks throughout Waconia. Residents and visitors are invited to tour them all and vote for their favorite. It's a perfect family outing — grab a map, walk or drive the route, and enjoy the fall colors alongside some seriously creative scarecrow artistry. The event runs October 8–18.",
+    longDescription: "The Waconia Scarecrow Tour is a beloved fall tradition that turns the whole town into an outdoor art gallery. Over ten days in October, creatively designed scarecrows are placed at businesses and landmarks throughout Waconia. Residents and visitors are invited to tour them all and vote for their favorite. It's a perfect family outing — grab a map, walk or drive the route, and enjoy the fall colors alongside some seriously creative scarecrow artistry. The 2027 tour runs October 14–24, per the Chamber; the 2026 tour ran October 8–18.",
     image: '/images/event-harvest-festival.webp',
     category: 'Community',
     free: true,
@@ -206,34 +227,40 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'trunk-or-treat-2026',
+    slug: 'trunk-or-treat',
+    edition: '2027',
+    lastHeld: 'October 25, 2026',
     title: 'Trunk or Treat at the Carver County Fairgrounds',
-    date: 'October 25, 2026',
-    dateSort: '2026-10-25',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-10-24', // placeholder for ordering only
+    datesTba: true,
     startTime: '14:00',
     endTime: '16:00',
     recurring: false,
     venue: 'Carver County Fairgrounds, Main Gate',
     address: '501 West 3rd Street, Waconia, MN 55387',
-    description: 'Free Halloween trunk-or-treat at the fairgrounds, 2 to 4pm. Bring kids in costume, or sign up to decorate a trunk.',
-    longDescription: "The Carver County Junior Fair Board hosts a free Trunk or Treat at the Carver County Fairgrounds on Sunday, October 25, 2026, from 2pm to 4pm, at the Main Gate on West 3rd Street. Families can bring children in costume to collect candy from decorated vehicle trunks. If you want to decorate a trunk and hand out candy, the organizers ask you to sign up in advance; families who are only bringing kids do not need to register. Details and the trunk sign-up are on the Waconia Chamber's community calendar.",
+    description: 'Free Halloween trunk-or-treat at the fairgrounds. The 2026 one ran 2 to 4pm on October 25; no 2027 date is posted yet.',
+    longDescription: "The Carver County Junior Fair Board hosted a free Trunk or Treat at the Carver County Fairgrounds on Sunday, October 25, 2026, from 2pm to 4pm, at the Main Gate on West 3rd Street. Families can bring children in costume to collect candy from decorated vehicle trunks. If you want to decorate a trunk and hand out candy, the organizers asked you to sign up in advance; families only bringing kids did not need to register. Watch the Waconia Chamber's community calendar for a 2027 date.",
     image: '/images/event-harvest-festival.webp',
     category: 'Community',
     free: true,
-    website: 'https://waconia.destinationwaconia.org/events/details/trunk-or-treat-carver-county-fairgrounds-10-25-2026-11415',
+    website: 'https://waconia.destinationwaconia.org/events/',
     highlights: [
-      'Sunday, October 25, 2026, 2pm to 4pm',
+      '2026: Sunday, October 25, 2pm to 4pm',
       'Carver County Fairgrounds, Main Gate',
-      'Free; no registration needed to bring kids',
-      'Trunk decorators sign up in advance',
+      'Free; no registration was needed to bring kids',
+      'Trunk decorators signed up in advance',
       'Hosted by the Carver County Junior Fair Board',
     ],
   },
   {
-    slug: 'tree-lighting-2026',
+    slug: 'tree-lighting',
+    edition: '2027',
+    lastHeld: 'November 27, 2026',
     title: 'Tree Lighting in the Park',
-    date: 'November 27, 2026',
-    dateSort: '2026-11-27',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-11-26', // placeholder for ordering only
+    datesTba: true,
     startTime: '18:00',
     endTime: '20:00',
     recurring: true,
@@ -256,11 +283,14 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'deardorff-apple-season-2026',
+    slug: 'deardorff-apple-season',
+    edition: '2027',
+    lastHeld: 'Labor Day weekend to late October 2026',
     title: 'Apple Season at Deardorff Orchards',
-    date: 'Labor Day weekend – late October',
-    dateSort: '2026-09-05',
-    endDateSort: '2026-10-31',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-09-04', // placeholder for ordering only
+    datesTba: true,
+    endDateSort: '2027-10-31',
     recurring: true,
     recurringNote: 'Seasonal — opens Labor Day weekend, runs until the trees are picked out (typically late October)',
     venue: 'Deardorff Orchards & Vineyards',
@@ -280,10 +310,12 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'dear-hunting-day-2026',
+    slug: 'dear-hunting-day',
+    edition: '2027',
+    lastHeld: 'November 7, 2026',
     title: 'D.E.A.R. Hunting Shopping Day',
-    date: 'November 7, 2026',
-    dateSort: '2026-11-07',
+    date: 'November 6, 2027',
+    dateSort: '2027-11-06',
     startTime: '09:00',
     endTime: '16:00',
     recurring: true,
@@ -306,10 +338,13 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'pink-friday-2026',
+    slug: 'pink-friday',
+    edition: '2027',
+    lastHeld: 'November 20, 2026',
     title: 'Pink Friday Shopping',
-    date: 'November 20, 2026',
-    dateSort: '2026-11-20',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-11-19', // placeholder for ordering only
+    datesTba: true,
     startTime: '09:00',
     endTime: '17:00',
     recurring: true,
@@ -330,10 +365,13 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'small-business-saturday-2026',
+    slug: 'small-business-saturday',
+    edition: '2027',
+    lastHeld: 'November 28, 2026',
     title: 'Small Business Saturday',
-    date: 'November 28, 2026',
-    dateSort: '2026-11-28',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-11-27', // placeholder for ordering only
+    datesTba: true,
     startTime: '09:00',
     endTime: '17:00',
     recurring: true,
@@ -355,18 +393,19 @@ export const events: Event[] = [
     ],
   },
   {
-    slug: 'waconia-christkindlsmarkt-2026',
+    slug: 'waconia-christkindlsmarkt',
+    edition: '2027',
     title: 'Waconia Christkindlsmarkt',
-    date: 'Early December 2026 — dates TBA',
-    dateSort: '2026-12-04',
-    endDateSort: '2026-12-13',
+    date: '2027 dates not announced yet',
+    dateSort: '2027-12-03', // placeholder for ordering only
+    endDateSort: '2027-12-12',
     recurring: true,
-    recurringNote: 'Annual — typically the first two weekends of December (2026 dates not posted as of Dec 2)',
+    recurringNote: 'Annual — typically the first two weekends of December',
     datesTba: true,
     venue: 'City Square Park',
     address: '104 E Main St, Waconia, MN 55387',
     description: 'A free German-style open-air Christmas market in City Square Park — Glühwein, live reindeer, a lantern parade, Krampus, and the Christkind.',
-    longDescription: "The Christkindlsmarkt is a German-style open-air Christmas market that transformed City Square Park into a holiday village for the first time in 2025, after 19 years in Excelsior. Wooden vendor stalls sell handmade gifts and old-world food and drink — including mugs of warm Glühwein — while the entertainment lineup runs from live music, storytelling, and a magic show to visits with the Christkind, Saint Nicholas, and the mischievous Krampus. Kids can meet live reindeer, and the St. Martin's children's lantern parade lights up Saturday evenings. Admission is free. The market typically runs Friday through Sunday across the first two weekends of December; as of December 2, 2026 the organizer had not posted 2026 dates (its Chamber listing still shows the 2025 market, and christmasinwaconia.com, the festival's old website, now belongs to an unrelated site). Call the organizer at (952) 292-8898 before you go.",
+    longDescription: "The Christkindlsmarkt is a German-style open-air Christmas market that transformed City Square Park into a holiday village for the first time in 2025, after 19 years in Excelsior. Wooden vendor stalls sell handmade gifts and old-world food and drink — including mugs of warm Glühwein — while the entertainment lineup runs from live music, storytelling, and a magic show to visits with the Christkind, Saint Nicholas, and the mischievous Krampus. Kids can meet live reindeer, and the St. Martin's children's lantern parade lights up Saturday evenings. Admission is free. The market typically runs Friday through Sunday across the first two weekends of December; in 2025 that was December 5 to 7 and 12 to 14. The organizer has not posted 2027 dates yet, and we could not confirm the 2026 dates from the organizer either: as of December 2, 2026 its Chamber listing still showed the 2025 market. christmasinwaconia.com, the festival's old website, now belongs to an unrelated site. Call the organizer at (952) 292-8898 before you go.",
     image: '/images/event-harvest-festival.webp',
     category: 'Holiday',
     free: true,
@@ -383,6 +422,16 @@ export const events: Event[] = [
 
 export function getEventBySlug(slug: string): Event | undefined {
   return events.find(e => e.slug === slug);
+}
+
+/** Display name with the edition year, e.g. 'Nickle Dickle Day 2027'. The URL stays year-free so it keeps its rankings from one year to the next. */
+export function eventHeading(e: Event): string {
+  return `${e.title} ${e.edition}`;
+}
+
+/** The date line for cards: the edition's own date (or that it isn't announced yet); weekly events show their schedule. */
+export function eventDateLine(e: Event): string {
+  return e.recurrencePattern === 'weekly' && !e.datesTba ? (e.recurringNote ?? e.date) : e.date;
 }
 
 /**

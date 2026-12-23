@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { events, getEventBySlug, toIsoDateTime } from "../../lib/events";
+import { eventHeading, events, getEventBySlug, toIsoDateTime } from "../../lib/events";
 import { buildMetadata, SITE_URL } from "../../lib/metadata";
 import { Breadcrumb } from "../../components/Breadcrumb";
 
@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const event = getEventBySlug(slug);
   if (!event) return {};
   return buildMetadata({
-    title: `${event.title} — Waconia, MN`,
-    description: event.description,
+    title: `${eventHeading(event)} — Waconia, MN`,
+    description: event.datesTba ? `${event.edition} dates not announced yet. ${event.description}` : event.description,
     path: `/events/${slug}`,
   });
 }
@@ -45,7 +45,7 @@ export default async function EventDetailPage({ params }: Props) {
 
       {/* Hero image */}
       <div className="relative aspect-[16/7] rounded-2xl overflow-hidden mt-6 mb-8">
-        <Image src={event.image} alt={event.title} fill className="object-cover" priority />
+        <Image src={event.image} alt={eventHeading(event)} fill className="object-cover" priority />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
         <div className="absolute bottom-6 left-6 right-6">
           <div className="flex items-center gap-2 flex-wrap mb-2">
@@ -55,7 +55,7 @@ export default async function EventDetailPage({ params }: Props) {
             {event.free && <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">Free</span>}
             {event.recurring && <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-white/20 text-white backdrop-blur-sm">Recurring</span>}
           </div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">{event.title}</h1>
+          <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">{eventHeading(event)}</h1>
         </div>
       </div>
 
@@ -65,6 +65,10 @@ export default async function EventDetailPage({ params }: Props) {
 
           {/* Description */}
           <div>
+            <p className="text-text-primary font-medium mb-3">
+              {event.edition}: {event.datesTba ? "dates not announced yet" : event.date}
+              {event.lastHeld ? ` · last held ${event.lastHeld}` : ""}
+            </p>
             <p className="text-text-muted leading-relaxed text-base">{event.longDescription}</p>
           </div>
 
@@ -95,8 +99,10 @@ export default async function EventDetailPage({ params }: Props) {
               <div className="flex items-start gap-3">
                 <span className="text-xl">📅</span>
                 <div>
-                  <p className="font-medium text-text-primary">{event.recurring ? "Recurring" : "Date"}</p>
-                  <p className="text-text-muted">{event.recurringNote ?? event.date}</p>
+                  <p className="font-medium text-text-primary">{event.edition} dates</p>
+                  <p className="text-text-muted">{event.datesTba ? "Not announced yet" : event.date}</p>
+                  {event.recurringNote && <p className="text-text-muted mt-1">{event.recurringNote}</p>}
+                  {event.lastHeld && <p className="text-text-muted mt-1">Last held: {event.lastHeld}</p>}
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -146,7 +152,7 @@ export default async function EventDetailPage({ params }: Props) {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": event.recurring ? ["Event", "EventSeries"] : "Event",
-            name: event.title,
+            name: eventHeading(event),
             description: event.description,
             url: `${SITE_URL}/events/${event.slug}`,
             startDate: toIsoDateTime(event.dateSort, event.startTime),
