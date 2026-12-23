@@ -36,6 +36,22 @@ const nextConfig = {
       to("/listing-category/:slug*", "/directory"),
       to("/waconia-minnesota-movie-theaters", "/directory/emagine-waconia"),
       to("/lake-waconia", "/guides/lake-waconia"),
+      // 2026-12-22: event pages went year-free so each keeps its rankings from one
+      // year to the next (the Christkindlsmarkt page had 356 Google clicks in 90 days).
+      to("/events/nickle-dickle-day-2026", "/events/nickle-dickle-day"),
+      to("/events/waconia-farmers-market-2026", "/events/waconia-farmers-market"),
+      to("/events/carver-county-fair-2026", "/events/carver-county-fair"),
+      to("/events/sister-saturday-2026", "/events/sister-saturday"),
+      to("/events/art-wander-2026", "/events/art-wander"),
+      to("/events/fall-on-the-farm-2026", "/events/fall-on-the-farm"),
+      to("/events/scarecrow-tour-2026", "/events/scarecrow-tour"),
+      to("/events/trunk-or-treat-2026", "/events/trunk-or-treat"),
+      to("/events/tree-lighting-2026", "/events/tree-lighting"),
+      to("/events/deardorff-apple-season-2026", "/events/deardorff-apple-season"),
+      to("/events/dear-hunting-day-2026", "/events/dear-hunting-day"),
+      to("/events/pink-friday-2026", "/events/pink-friday"),
+      to("/events/small-business-saturday-2026", "/events/small-business-saturday"),
+      to("/events/waconia-christkindlsmarkt-2026", "/events/waconia-christkindlsmarkt"),
     ];
   },
 };

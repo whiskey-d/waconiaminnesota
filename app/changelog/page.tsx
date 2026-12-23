@@ -17,6 +17,13 @@ interface ChangelogEntry {
 
 const ENTRIES: ChangelogEntry[] = [
   {
+    date: "2026-12-22",
+    highlights: [
+      "Event pages now have addresses without a year (for example /events/waconia-christkindlsmarkt), so one page follows each event from year to year. The old 2026 addresses redirect to them.",
+      "Every event page now covers the 2027 edition. Where the organizer has not posted 2027 dates, the page says so and lists when the event was last held.",
+    ],
+  },
+  {
     date: "2026-10-06",
     highlights: [
       "Fact-checked every directory listing and guide against the businesses' and agencies' own websites. Many older entries had wrong addresses, phone numbers, hours or invented details; all are corrected.",

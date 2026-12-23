@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata } from "../lib/metadata";
-import { getUpcomingEvents } from "../lib/events";
+import { eventDateLine, eventHeading, getUpcomingEvents } from "../lib/events";
 
 export const metadata: Metadata = buildMetadata({
   title: "Local Events — Waconia, Minnesota",
@@ -72,7 +72,7 @@ export default function EventsPage() {
               <div className="relative w-full sm:w-64 shrink-0 aspect-[4/3] sm:aspect-auto sm:h-auto min-h-[160px]">
                 <Image
                   src={event.image}
-                  alt={event.title}
+                  alt={eventHeading(event)}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -97,11 +97,11 @@ export default function EventsPage() {
                 </div>
 
                 <p className="text-xs font-semibold uppercase tracking-wider text-primary mb-1">
-                  {event.recurringNote ?? event.date}
+                  {eventDateLine(event)}
                 </p>
 
                 <h2 className="text-xl font-bold text-text-primary mb-1 group-hover:text-primary transition-colors">
-                  {event.title}
+                  {eventHeading(event)}
                 </h2>
                 <p className="text-sm text-text-muted flex items-center gap-1 mb-3">
                   📍 {event.venue}

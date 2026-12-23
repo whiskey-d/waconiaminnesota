@@ -74,7 +74,7 @@ const PICKS: Pick[] = [
     title: "Carver County Fair",
     detail:
       "Five days every August at the fairgrounds on West 3rd Street. Demolition derby, tractor pull, midway and livestock. The 2027 fair runs August 11 to 15.",
-    href: "/events/carver-county-fair-2026",
+    href: "/events/carver-county-fair",
     cta: "Event details",
   },
   {
@@ -82,7 +82,7 @@ const PICKS: Pick[] = [
     title: "Nickle Dickle Day",
     detail:
       "The Chamber's downtown festival, held since 1961 on the second Saturday after Labor Day, 8am to 5pm. Free. The 2027 date is September 18.",
-    href: "/events/nickle-dickle-day-2026",
+    href: "/events/nickle-dickle-day",
     cta: "Event details",
   },
   {

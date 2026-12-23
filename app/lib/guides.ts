@@ -2392,7 +2392,7 @@ export const guides: Guide[] = [
             icon: "🎃",
             title: "Free Family Outing",
             body: "The Scarecrow Tour is a self-guided walk or drive. Grab a coffee downtown, walk the route and vote for your favorite.",
-            link: { label: "Event Details →", href: "/events/scarecrow-tour-2026" },
+            link: { label: "Event Details →", href: "/events/scarecrow-tour" },
           },
         ],
       },
@@ -3072,7 +3072,7 @@ export const guides: Guide[] = [
             icon: "📅",
             title: "Schedule & Details",
             body: "See the event listing with map, times and the official Chamber link.",
-            link: { label: "Nickle Dickle Day Event Page →", href: "/events/nickle-dickle-day-2026" },
+            link: { label: "Nickle Dickle Day Event Page →", href: "/events/nickle-dickle-day" },
           },
           {
             icon: "🍔",
@@ -3202,7 +3202,7 @@ export const guides: Guide[] = [
             icon: "🎟️",
             title: "Event Listing",
             body: "Dates, location and the official fair link.",
-            link: { label: "Carver County Fair Event Page →", href: "/events/carver-county-fair-2026" },
+            link: { label: "Carver County Fair Event Page →", href: "/events/carver-county-fair" },
           },
           {
             icon: "🎡",
@@ -3323,7 +3323,7 @@ export const guides: Guide[] = [
             icon: "📅",
             title: "Dates & Location",
             body: "See the event listing with map and the weekly schedule for the current season.",
-            link: { label: "Farmers Market Event Page →", href: "/events/waconia-farmers-market-2026" },
+            link: { label: "Farmers Market Event Page →", href: "/events/waconia-farmers-market" },
           },
           {
             icon: "🍅",
@@ -3828,7 +3828,7 @@ export const guides: Guide[] = [
             icon: "🏮",
             title: "Christkindlsmarkt Listing",
             body: "Our event page will carry the 2026 dates once the organizer posts them.",
-            link: { label: "Event details →", href: "/events/waconia-christkindlsmarkt-2026" },
+            link: { label: "Event details →", href: "/events/waconia-christkindlsmarkt" },
           },
           {
             icon: "🍷",

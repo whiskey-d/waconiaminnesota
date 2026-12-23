@@ -67,7 +67,7 @@ export function GET() {
     lines.push(`DTSTAMP:${dtStamp}`);
     lines.push(`DTSTART;TZID=America/Chicago:${startDt}`);
     lines.push(`DTEND;TZID=America/Chicago:${endDt}`);
-    lines.push(fold(`SUMMARY:${escape(e.title)}`));
+    lines.push(fold(`SUMMARY:${escape(`${e.title} ${e.edition}`)}`));
     lines.push(fold(`DESCRIPTION:${escape(e.description)} — ${url}`));
     lines.push(fold(`LOCATION:${escape(e.address)}`));
     lines.push(fold(`URL:${url}`));

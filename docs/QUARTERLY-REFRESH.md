@@ -19,8 +19,8 @@ Run through this every three months. **Estimated time: 30-60 minutes.**
 
 ### 1. Events (`app/lib/events.ts`)
 - [ ] For each event: is the `dateSort` (and `endDateSort`) in the future?
-- [ ] If an annual event has passed, bump it to next year (e.g. `2026-09-19` → `2027-09-19`) and update the `slug` (e.g. `nickle-dickle-day-2026` → `nickle-dickle-day-2027`).
-- [ ] If you change a slug, search the codebase for the old slug and update any cross-references.
+- [ ] If an annual event has passed, bump `edition` to next year and set `datesTba: true` with `date: '<year> dates not announced yet'` until the organizer posts dates; move the old dates into `lastHeld`. **Never change the `slug`**: event URLs are year-free since 2026-12-22 so they keep their rankings (old `-2026` URLs 308 to them in `next.config.js`).
+- [ ] When the organizer posts dates, set `date`, `dateSort`/`endDateSort` and drop `datesTba` (that turns the Event JSON-LD and the .ics entry back on).
 - [ ] Verify `recurringNote` text reads correctly for the new year.
 
 ### 2. Sitemap (`app/sitemap.ts`)
